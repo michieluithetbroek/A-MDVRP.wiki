@@ -1,4 +1,4 @@
-Each cut is implemented in a separate class that uses public inheritance from the Cut base class. Each cut returns a vector with CutReturn structs (see [below](https://github.com/michieluithetbroek/mdvrp/wiki/Valid-Inequalities#cutreturn-struct) or [cut.h](https://github.com/michieluithetbroek/mdvrp/blob/master/cpp/cuts/cut.h) for the struct).
+Each cut is implemented in a separate class that uses public inheritance from the Cut base class. Each cut returns a vector with CutReturn structs (see [below](https://github.com/michieluithetbroek/A-MDVRP/wiki/Valid-Inequalities#cutreturn-struct) or [cut.h](https://github.com/michieluithetbroek/mdvrp/blob/master/cpp/cuts/cut.h) for the struct).
 
 The derived cut classes separate the valid inequalities and are independent of the solver (e.g., CPLEX or Gurobi) that is used. The derived cut classes return an `std::vector<CutReturn>`, which the Cut base class transforms into a vector of CPLEX expressions. If you want to use another solver (say Gurobi), you only have to add a function `create_gurobiConstraint.cc` to the Cut base class and call this function in `Cut::getCuts()`.
 
