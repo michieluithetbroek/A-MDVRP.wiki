@@ -8,7 +8,7 @@ In the remainder of this page, we give some [additional notes](https://github.co
 
 ### Some additional notes
 
-TODO: for some instances, the upper bound procedure finds very good (or even optimal) solutions within seconds. One may consider running the upper bound procedure for a few seconds before the branch-and-cut model is initialized. Hereby a potentially good solution can be used in the pre-processing stage of the solver used for the branch-and-cut algorithm (i.e., possible allowing to price out some variables).
+TODO: for some instances, the upper bound procedure finds very good (or even optimal) solutions within seconds. One may consider running the upper bound procedure for a few seconds before the branch-and-cut model is initialized. Hereby a potentially good solution can be used in the pre-processing stage of the solver used for the branch-and-cut algorithm (i.e., possibly allowing to price out some variables).
 
 ### How to call the procedure in C++
 TODO: Explain how to call the procedure, i.e., how to use our C++ code.
