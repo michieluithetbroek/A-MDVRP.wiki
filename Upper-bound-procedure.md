@@ -1,1 +1,5 @@
-To do
+The branch-and-cut algorithm does not always find high-quality solutions for all problem types that we considered in our paper. We, therefore, decided to use the branch-and-cut algorithm to provide lower bounds and to use a simple yet effective upper bound procedure to find feasible solutions. An additional benefit of this approach is that the solver (e.g., CPLEX) used for the branch-and-cut can be set on 'focus on lower bounds', which enhances the quality of the lower bounds.
+
+Our goal is to provide an as simple as possible upper bound procedure and thus we did not develop heuristics tailored for our problem (e.g., an ALNS). The idea of the upper bound procedure is to use a compact problem formulation in which we only consider promising arcs, that is, for every customer node we only consider the `n` cheapest outgoing arcs. The resulting MIP is solved with off-the-shelf MIP solvers. This approach is very simple to implement but appeared to be surprisingly effective for the problem types considered in our paper. 
+
+TODO: give a detailed explanation of the flow of the procedure (i.e., `n` increases over time).
