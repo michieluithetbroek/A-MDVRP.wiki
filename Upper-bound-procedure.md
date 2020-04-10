@@ -4,6 +4,8 @@ Our goal is to provide an as simple as possible upper bound procedure that does 
 
 For more details on the implementation and the performance of the upper bound procedure (i.e., how many CPU cores are used, how does `n` increase over time, and when are solutions communicated to the branch-and-cut algorithm), we refer to Sections 5.1 and 6.4 of our paper.
 
+In the remainder of this page, we give some [additional notes](https://github.com/michieluithetbroek/A-MDVRP/wiki/Upper-bound-procedure/_edit#some-additional-notes) and we explain [how to use our C++ implementation](https://github.com/michieluithetbroek/A-MDVRP/wiki/Upper-bound-procedure/_edit#how-to-call-the-procedure-in-c).
+
 ### Some additional notes
 
 TODO: for some instances, the upper bound procedure finds very good (or even optimal) solutions within seconds. One may consider running the upper bound procedure for a few seconds before the branch-and-cut model is initialized. Hereby a potentially good solution can be used in the pre-processing stage of the solver used for the branch-and-cut algorithm (i.e., possible allowing to price out some variables).
