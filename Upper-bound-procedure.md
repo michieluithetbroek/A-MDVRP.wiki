@@ -2,4 +2,7 @@ The branch-and-cut algorithm does not always find high-quality solutions for all
 
 Our goal is to provide an as simple as possible upper bound procedure and thus we did not develop heuristics tailored for our problem (e.g., an ALNS). The idea of the upper bound procedure is to use a compact problem formulation in which we only consider promising arcs, that is, for every customer node we only consider the `n` cheapest outgoing arcs. The resulting MIP is solved with off-the-shelf MIP solvers. This approach is very simple to implement but appeared to be surprisingly effective for the problem types considered in our paper. 
 
-TODO: give a detailed explanation of the flow of the procedure (i.e., `n` increases over time).
+For more details on the implementation and the performance of the upper bound procedure (i.e., how many CPU cores are used, how does `n` increase over time, and when are solutions communicated to the branch-and-cut algorithm), we refer to Sections 5.1 and 6.4 of our paper.
+
+### How to call the procedure in C++
+TODO: Explain how to call the procedure, i.e., how to use our C++ code.
