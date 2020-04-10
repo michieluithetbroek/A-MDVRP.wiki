@@ -4,7 +4,7 @@ Our goal is to provide an as simple as possible upper bound procedure that does 
 
 For more details on the implementation and the performance of the upper bound procedure (i.e., how many CPU cores are used, how does `n` increase over time, and when are solutions communicated to the branch-and-cut algorithm), we refer to Sections 5.1 and 6.4 of our paper.
 
-In the remainder of this page, we give some [additional notes](https://github.com/michieluithetbroek/A-MDVRP/wiki/Upper-bound-procedure/_edit#some-additional-notes) and we explain [how to use our C++ implementation](https://github.com/michieluithetbroek/A-MDVRP/wiki/Upper-bound-procedure/_edit#how-to-call-the-procedure-in-c).
+In the remainder of this page, we give some [additional notes](https://github.com/michieluithetbroek/A-MDVRP/wiki/Upper-bound-procedure#some-additional-notes) and we explain [how to use our C++ implementation](https://github.com/michieluithetbroek/A-MDVRP/wiki/Upper-bound-procedure/#how-to-call-the-procedure-in-c).
 
 ### Some additional notes
 
